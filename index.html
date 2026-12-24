@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Otu Gideon Eyong | Data Analyst & Python Developer</title>
+  <style>
+    :root {
+      --bg: #0b1020;
+      --card: #131b33;
+      --text: #eef2ff;
+      --muted: #b6c2e2;
+      --accent: #4f8cff;
+      --border: rgba(255,255,255,0.12);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 18px 0;
+      position: sticky; top: 0; background: rgba(11,16,32,0.92); backdrop-filter: blur(8px);
+    }
+    nav { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+    .brand { font-weight: 700; letter-spacing: 0.4px; }
+    .nav-links a { color: var(--muted); text-decoration: none; margin-left: 18px; font-size: 0.95rem; }
+    .nav-links a:hover { color: var(--text); }
+    .hero { padding: 72px 0 48px; }
+    .hero h1 { font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.15; margin-bottom: 12px; }
+    .subtitle { color: #9ec0ff; font-weight: 600; margin-bottom: 18px; }
+    .hero p { color: var(--muted); max-width: 68ch; margin-bottom: 24px; }
+    .btn {
+      display: inline-block; background: var(--accent); color: #fff; text-decoration: none;
+      padding: 11px 18px; border-radius: 8px; font-weight: 600;
+    }
+    section { padding: 40px 0; border-top: 1px solid var(--border); }
+    h2 { font-size: 1.45rem; margin-bottom: 18px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px;
+    }
+    .card h3 { font-size: 1.08rem; margin-bottom: 8px; }
+    .card p, li { color: var(--muted); font-size: 0.95rem; }
+    ul { padding-left: 18px; }
+    .contact-box { display: grid; gap: 8px; color: var(--muted); }
+    footer { padding: 28px 0; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; text-align: center; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="brand">Otu Gideon Eyong</div>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#credentials">Credentials</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" style="border-top:none;">
+      <div class="subtitle">Data Analyst &amp; Python Developer | Remote-Ready</div>
+      <h1>Turning raw datasets into clear, reliable decisions.</h1>
+      <p>Based in Benin City, Nigeria. Focused on clean data pipelines, SQL querying, spreadsheet modeling, and visual reporting for remote teams and freelance clients.</p>
+      <a class="btn" href="#projects">View Selected Projects</a>
+    </section>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p style="color:var(--muted); max-width:72ch;">
+        Detail-oriented Data Analyst and Python programmer focused on turning raw datasets into clear, actionable insights. Experienced with SQL (MySQL Workbench), Microsoft Excel, Tableau, and Python (Jupyter Notebook, Spyder), backed by Cisco Networking Academy training in data analytics, Python programming, and cybersecurity fundamentals.
+      </p>
+    </section>
+
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Programming &amp; Analysis</h3>
+          <p>Python, SQL, Jupyter Notebook, Spyder, and MySQL Workbench for cleaning, structuring, and querying data.</p>
+        </div>
+        <div class="card">
+          <h3>Visualization &amp; Reporting</h3>
+          <p>Tableau and Microsoft Excel for clear summaries, trend comparisons, and stakeholder-ready dashboards.</p>
+        </div>
+        <div class="card">
+          <h3>Foundations</h3>
+          <p>Cybersecurity fundamentals, data cleaning, edge-case validation, and methodical troubleshooting.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Selected Projects</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Python Data Analysis</h3>
+          <p>Cleaned structured datasets, handled missing values and duplicates, and generated reproducible summary tables in Jupyter Notebook / Spyder.</p>
+        </div>
+        <div class="card">
+          <h3>SQL Insights</h3>
+          <p>Wrote joins, aggregations, and filters in MySQL Workbench to answer targeted reporting questions and verify edge cases.</p>
+        </div>
+        <div class="card">
+          <h3>Dashboard Reporting</h3>
+          <p>Built organized Excel sheets and Tableau views to track metrics and make performance trends easy to scan.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="credentials">
+      <h2>Certifications &amp; Education</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Certifications</h3>
+          <ul>
+            <li>Cisco Networking Academy: Data Analytics</li>
+            <li>Cisco Networking Academy: Python Programming</li>
+            <li>Cisco Networking Academy: Cybersecurity Fundamentals</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Education</h3>
+          <p>Secondary School Certificate (O-Level)</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Let's Work Together</h2>
+      <div class="contact-box">
+        <p>Based in Benin City, Nigeria and available for remote data analytics and Python opportunities.</p>
+        <p><strong>Email:</strong> gideoneyongotu@gmail.com</p>
+        <p><strong>WhatsApp:</strong> +234 810 667 3811</p>
+        <p><strong>GitHub:</strong> Coming soon</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© Otu Gideon Eyong. All rights reserved.</div>
+  </footer>
+</body>
+</html>
